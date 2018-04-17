@@ -138,6 +138,26 @@ Testing will be performed at several points in the life cycle as the product is 
 (For each level of testing there should be a test plan and the appropriate set of deliverables. Identify the inputs required for each type of test. Specify the source of the input. Also, identify the outputs from each type of testing and specify the purpose and format for each test output. Specify the minimum degree of comprehensiveness desired. Identify the techniques that will be used to judge the comprehensiveness of the testing effort. Specify any additional completion criteria (e.g., error frequency). The techniques to be used to trace requirements should also be specified.)
 
 ![](https://files.slack.com/files-pri/T9WQCBZ9Q-FA7QBGGCT/image.png)
+Methods with CC over 50:
+net.sf.freecol.common.networking.DiplomacyMessage.java.handle();
+
+net.sf.freecol.common.model.Player.java.Player.getAllColonyValues();
+net.sf.freecol.common.model.Specification.java.Specification.fixSpec();
+net.sf.freecol.common.model.Map.java.Map.searchMap();
+
+net.sf.freecol.server.ai.EuropeanAIPlayer.java.EuropeanAIPlayer.cheat();
+net.sf.freecol.server.ai.EuropeanAIPlayer.java.EuropeanAIPlayer.giveNormalMissions();
+net.sf.freecol.server.ai.ColonyPlan.java.ColonyPlan.assignWorkers();
+net.sf.freecol.server.ai.REFAIPlayer.java.REFAIPlayer.giveNormalMissions();
+
+net.sf.freecol.FreeCol.java.FreeCol.handleArgs();
+
+net.sf.freecol.client.control.InGameController.java.InGameController.moveDirection();
+
+net.sf.freecol.server.model.ServerRegion.java.requireFixedRegions();
+net.sf.freecol.server.model.ServerPlayer.java.csCombat();
+net.sf.freecol.server.model.ServerColony.java.csNewTurn();
+net.sf.freecol.server.model.ServerUtil.java.csMove();
 
 		5.1 Component Testing 
 (Testing conducted to verify the implementation of the design for one software element (e.g., unit, module) or a collection of software elements. Sometimes called unit testing. The purpose of component testing is to ensure that the program logic is complete and correct and ensuring that the component works as designed.)
