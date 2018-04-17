@@ -9,33 +9,21 @@ This document is an annotated outline for a Software Test Plan, adapted from the
 Tailor as appropriate.  Where you decide to omit a section, you might keep the header, but insert a comment saying why you omit the element.  
  
 				
- 
-
 
 Group Name
-
+Collin Peluso
+Dalton Watts
+Cole Bennington
+William Petty
 
 
 <Insert Game Image/Icon>
 
 
 
-Project Name
+FreeCol
 
 Software Quality Assurance Plan
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 Version: (n)	Date: (mm/dd/yyyy)
@@ -48,7 +36,8 @@ Document History and Distribution
 1.	Revision History
 
 Revision #	Revision Date	Description of Change	Author
-			
+1		4/16/18         Ran analysis tools      Collin
+
 			
 			
 			
