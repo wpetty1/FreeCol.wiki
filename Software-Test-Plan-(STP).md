@@ -93,8 +93,6 @@ We will be testing the classes with Afferent Coupling greater than 15 (an arbitr
 * net.sf.freecol.common.option 
 * net.sf.freecol.common.debug
 
-![](https://files.slack.com/files-pri/T9WQCBZ9Q-FABPG1WTV/afferent_dependencies_sorted.png)
-
 ----------------------------------
 
 4.  FEATURES NOT TO BE TESTED
