@@ -39,18 +39,8 @@ TABLE OF CONTENTS
 7. TESTING PROCESS	5
 8. ENVIRONMENTAL REQUIREMENTS	6
 9. CHANGE MANAGEMENT PROCEDURES	7
-	
 
-
-
-
-
-
-
-
-
- 
-1.	INTRODUCTION
+1. INTRODUCTION
 
 TBD `The Introduction section of the Software Test Plan (STP) provides an overview of the project and the product test strategy, a list of testing deliverables, the plan for development and evolution of the STP, reference material, and agency definitions and acronyms used in the STP.`
 
