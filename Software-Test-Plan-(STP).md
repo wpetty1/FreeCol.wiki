@@ -1,5 +1,4 @@
-## Group 2WC
-### To The Western Sea
+## Group 2WC (To The Western Sea)
 
 * **Collin** Peluso
 * Dalton **Watts**
