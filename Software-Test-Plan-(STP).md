@@ -1,8 +1,10 @@
-# Group 2C (to sea)
-Collin Peluso
-Dalton Watts
-Cole Bennington
-William Petty
+# Group 2WC
+### To The Western Sea
+
+**Collin **Peluso
+Dalton **Watts**
+** Cole **Bennington
+**William **Petty
 
 ![](http://www.freecol.org/templates/freecol/images/logo.png)
 
