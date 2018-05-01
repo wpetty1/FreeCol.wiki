@@ -84,7 +84,7 @@ TBD (Describe the testing to be performed on all user documentation to ensure th
 
 3. FEATURES TO BE TESTED
 
-We will be testing the classes with high Afferent Coupling. Namely: 
+We will be testing the classes with Afferent Coupling greater than 15 (an arbitrary value). Namely: 
 * net.sf.freecol.common 
 * net.sf.freecol.common.model
 * net.sf.freecol.common.util
