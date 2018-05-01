@@ -93,7 +93,7 @@ We will be testing the classes with Afferent Coupling greater than 15 (an arbitr
 * net.sf.freecol.common.i18n
 * net.sf.freecol.common.option 
 * net.sf.freecol.common.debug
-
+~around 164 .java files to test
 ----------------------------------
 
 4.  FEATURES NOT TO BE TESTED
