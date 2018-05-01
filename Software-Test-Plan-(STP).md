@@ -66,6 +66,8 @@ We will be using Github for version control, and updating the Software Test Plan
 
 N/A
 
+----------------------------------
+
 2.	TEST ITEMS
 
 TBD
@@ -77,6 +79,8 @@ TBD (Outline testing to be performed by the developer for each module being buil
 		2.2 User Procedures 
 
 TBD (Describe the testing to be performed on all user documentation to ensure that it is correct, complete, and comprehensive.)
+
+----------------------------------
 
 3. FEATURES TO BE TESTED
 
@@ -91,10 +95,14 @@ We will be testing the classes with high Afferent Coupling. Namely:
 
 ![](https://files.slack.com/files-pri/T9WQCBZ9Q-FABPG1WTV/afferent_dependencies_sorted.png)
 
+----------------------------------
+
 4.  FEATURES NOT TO BE TESTED
 
 We will be avoiding any methods with complexity over 30 for the time being due to time constraints. We will also not be testing the AI packages due to their deep and subtle impact on the game, and we will not be testing the server packages in order to focus on a single-player experience.
 		
+----------------------------------
+
 5.  APPROACH
 
 TBD
@@ -131,6 +139,8 @@ TBD (Testing conducted to determine whether or not a system satisfies the accept
 
 TBD (Testing, done by the customer, using a pre-release version of the product to verify and validate that the system meets business functional requirements. The purpose of beta testing is to detect application faults, failures, and defects.)
 		
+----------------------------------
+
 
 6.  PASS / FAIL CRITERIA
 
@@ -147,6 +157,8 @@ TBD (Specify the conditions that need to be met to resume testing activities aft
 	6.3 Approval Criteria
 
 TBD (Specify the conditions that need to be met to approve test results. Define the formal testing approval process.)
+
+----------------------------------
 
 7. TESTING PROCESS
 
@@ -173,6 +185,8 @@ TBD (Identify the resources allocated for the performance of testing tasks. Iden
 TBD (Identify the high level schedule for each testing task. Establish specific milestones for initiating and completing each type of test activity, for the development of a comprehensive plan, for the receipt of each test input, and for the delivery of test output. Estimate the time required to do each test activity.)
 (When planning and scheduling testing activities, it must be recognized that the testing process is iterative based on the testing task dependencies.)
 
+----------------------------------
+
 8. ENVIRONMENTAL REQUIREMENTS
 
 TBD 	(Specify both the necessary and desired properties of the test environment including the physical characteristics, communications, mode of usage, and testing supplies. Also provide the levels of security required to perform test activities. Identify special test tools needed and other testing needs (space, machine time, and stationary supplies. Identify the source of all needs that is not currently available to the test group.) 
@@ -196,6 +210,8 @@ TBD (Identify the special software tools, techniques, and methodologies employed
 8.5 Risks and Assumptions
 
 TBD (Identify significant constraints on testing such as test item availability, test resource availability, and time constraints. Identify the risks and assumptions associated with testing tasks including schedule, resources, approach and documentation. Specify a contingency plan for each risk factor.)
+
+----------------------------------
 
 9. CHANGE MANAGEMENT PROCEDURES
 
