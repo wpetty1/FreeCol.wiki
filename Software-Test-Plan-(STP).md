@@ -19,9 +19,9 @@ Document History and Distribution
 
 1.	Revision History
 
-Revision #	Revision Date	Description of Change	Author
-1		4/16/18         Ran analysis (CodePro)  Collin
-2		4/30/18         Ran analysis (Jdepend)  Dalton
+* Revision #	Revision Date	Description of Change	Author
+* 1		4/16/18         Ran analysis (CodePro)  Collin
+* 2		4/30/18         Ran analysis (Jdepend)  Dalton
 			
 			
 			
@@ -54,22 +54,25 @@ TABLE OF CONTENTS
 
 TBD `The Introduction section of the Software Test Plan (STP) provides an overview of the project and the product test strategy, a list of testing deliverables, the plan for development and evolution of the STP, reference material, and agency definitions and acronyms used in the STP.`
 
-The Software Test Plan (STP) is designed to prescribe the scope, approach, resources, and schedule of all testing activities. The plan must identify the items to be tested, the features to be tested, the types of testing to be performed, the personnel responsible for testing, the resources and schedule required to complete testing, and the risks associated with the plan.
+**The Software Test Plan (STP) is designed to prescribe the scope, approach, resources, and schedule of all testing activities. The plan must identify the items to be tested, the features to be tested, the types of testing to be performed, the personnel responsible for testing, the resources and schedule required to complete testing, and the risks associated with the plan.**
 
 1.1 Objectives  
 Overall, we aim to generally improve the quality of FreeCol by focusing on the classes that will do the most to affect the program as a whole. Based on our analysis, we have narrowed it down to a few packages contained in the "common" package.
-		1.2 Testing Strategy 
+
+1.2 Testing Strategy 
 TBD
-		1.3 Scope 
+
+1.3 Scope 
 We will be using Github for version control, and updating the Software Test Plan as we make further decisions about our approach. 
 
-Testing will be performed at several points in the life cycle as the product is constructed. Testing is a very 'dependent' activity. As a result, test planning is a continuing activity performed throughout the system development life cycle. Test plans must be developed for each level of product testing.
+**Testing will be performed at several points in the life cycle as the product is constructed. Testing is a very 'dependent' activity. As a result, test planning is a continuing activity performed throughout the system development life cycle. Test plans must be developed for each level of product testing.**
 
-		1.5 Definitions and Acronyms 
+1.5 Definitions and Acronyms 
 N/A
 
 2.	TEST ITEMS
 TBD
+
 	2.1 Program Modules 
 TBD (Outline testing to be performed by the developer for each module being built.) 
 		
