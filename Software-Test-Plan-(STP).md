@@ -1,4 +1,4 @@
-# Group 2WC
+## Group 2WC
 ### To The Western Sea
 
 * **Collin** Peluso
