@@ -1,4 +1,4 @@
-# 2W2C
+# Group 2C (to sea)
 Collin Peluso
 Dalton Watts
 Cole Bennington
