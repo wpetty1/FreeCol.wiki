@@ -23,7 +23,7 @@ Document History and Distribution
 * Revision #	Revision Date	Description of Change	Author
 * 1		4/16/18         Ran analysis (CodePro)  Collin
 * 2		4/30/18         Ran analysis (Jdepend)  Dalton
-* 3		5/15/18		Wrapping up		Dalton			
+* 3		5/15/18		Some Documentation	Dalton			
 			
 			
 			
@@ -59,7 +59,9 @@ The primary constraint we have wrestled with: As we have not been solely focused
 
 We will be using Github for version control, and updating the Software Test Plan as we make further decisions about our approach. 
 
-1.4? 1.5? Definitions and Acronyms 
+1.4 ??? (Probably missing due to a typo in the template)
+
+1.5 Definitions and Acronyms 
 
 Cyclomatic Complexity: The number of linearly independent paths in the program's source code. 
 Afferent Coupling: The number of classes in other packages that depend upon classes within the package.
@@ -76,7 +78,7 @@ TBD (Outline testing to be performed by the developer for each module being buil
 		
 2.2 User Procedures 
 
-N/A: While we understand that automating tests for user documentation would be useful, it did not fit into our schedule.
+This step was skipped for expediency
 
 ----------------------------------
 
