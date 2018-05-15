@@ -11,7 +11,7 @@ FreeCol
 
 Software Quality Assurance Plan
 
-Version: (2)	Date: (04/30/2018)
+Version: (3)	Date: (05/15/2018)
  
 
 Document History and Distribution
@@ -23,7 +23,7 @@ Document History and Distribution
 * Revision #	Revision Date	Description of Change	Author
 * 1		4/16/18         Ran analysis (CodePro)  Collin
 * 2		4/30/18         Ran analysis (Jdepend)  Dalton
-			
+* 3		5/15/18		Wrapping up		Dalton			
 			
 			
 			
@@ -45,27 +45,24 @@ TABLE OF CONTENTS
 
 1. INTRODUCTION
 
-TBD `The Introduction section of the Software Test Plan (STP) provides an overview of the project and the product test strategy, a list of testing deliverables, the plan for development and evolution of the STP, reference material, and agency definitions and acronyms used in the STP.`
-
-**The Software Test Plan (STP) is designed to prescribe the scope, approach, resources, and schedule of all testing activities. The plan must identify the items to be tested, the features to be tested, the types of testing to be performed, the personnel responsible for testing, the resources and schedule required to complete testing, and the risks associated with the plan.**
-
 1.1 Objectives  
 
 Overall, we aim to generally improve the quality of FreeCol by focusing on the classes that will do the most to affect the program as a whole. Based on our analysis, we have narrowed it down to a few packages contained in the "common" package.
 
 1.2 Testing Strategy 
 
-TBD
+Please see 2 for specific testing information. 
+
+The primary constraint we have wrestled with: As we have not been solely focused on testing this product, and we have not been previously acquainted with its particular mechanisms, it took longer than desired to familiarize ourselves with the product adequately enough to begin work.
 
 1.3 Scope 
 
 We will be using Github for version control, and updating the Software Test Plan as we make further decisions about our approach. 
 
-**Testing will be performed at several points in the life cycle as the product is constructed. Testing is a very 'dependent' activity. As a result, test planning is a continuing activity performed throughout the system development life cycle. Test plans must be developed for each level of product testing.**
+1.4? 1.5? Definitions and Acronyms 
 
-1.5 Definitions and Acronyms 
-
-N/A
+Cyclomatic Complexity: The number of linearly independent paths in the program's source code. 
+Afferent Coupling: The number of classes in other packages that depend upon classes within the package.
 
 ----------------------------------
 
@@ -79,7 +76,7 @@ TBD (Outline testing to be performed by the developer for each module being buil
 		
 2.2 User Procedures 
 
-TBD (Describe the testing to be performed on all user documentation to ensure that it is correct, complete, and comprehensive.)
+N/A: While we understand that automating tests for user documentation would be useful, it did not fit into our schedule.
 
 ----------------------------------
 
@@ -99,12 +96,18 @@ We will be testing the classes with Afferent Coupling greater than 15 (an arbitr
 4.  FEATURES NOT TO BE TESTED
 
 We will be avoiding any methods with complexity over 30 for the time being due to time constraints. We will also not be testing the AI packages due to their deep and subtle impact on the game, and we will not be testing the server packages in order to focus on a single-player experience.
+
+We also will not be testing any classes outside of the common package, as a result of our chosen scope.
 		
 ----------------------------------
 
 5.  APPROACH
 
-TBD
+Our original approach to testing was originally based on Cyclomatic Complexity determined using CodePro, but most classes were above a reasonable threshold. Upon further investigation and through the advice of our superior(s), we decided that the approach did not narrow the scope within manageable limits. 
+
+As a follow-up, we utilized JDepend in order to narrow down the packages by Afferent Coupling. All of the results that were above a tentative threshold of 15 were within the common package, so we focused primarily on that and its sub-packages.
+
+To begin, we ran SpotBugs and CheckStyle on the packages and proceeded to correct important errors (Scary/Scariest bugs in SpotBugs, and essentially nothing in CheckStyle was worth fixing). Next, we generated a large number of test cases for common and its sub-packages using CodePro, and corrected/adjusted them to match our intentions. SonarLint was also used to accompany these other tools, providing key feedback during our test-creation and bug-smashing phase.
 
 5.1 Component Testing 
 
@@ -112,31 +115,43 @@ TBD (Testing conducted to verify the implementation of the design for one softwa
  
 5.2 Integration Testing 
 
-TBD (Testing conducted in which software elements, hardware elements, or both are combined and tested until the entire system has been integrated. The purpose of integration testing is to ensure that design objectives are met and ensures that the software, as a complete entity, complies with operational requirements. Integration testing is also called System Testing.)	 
+Due to monetary and time constraints, we have not prepared additional test plans; However, this program should likely be tested to confirm it runs with at least the following configurations (formed using the ACTS Combinatorial Testing Application):
+
+Operating System, Graphics Card, Central Processing Unit
+1	Mac OS,	NVidia,	Intel
+2	Windows OS,	NVidia,	AMD
+3	Mac OS,	AMD	AMD
+4	Windows OS,	AMD,	Intel
+5	Mac OS,	Integrated Graphics,	AMD
+6	Windows OS,	Integrated Graphics,	Intel
 
 5.3 Interface Testing 
 
-TBD (Testing done to ensure that the application operates efficiently and effectively outside the application boundary with all interface systems.)
+This step was skipped for expediency
 	
 5.4 Security Testing
 
-TBD (Testing done to ensure that the application systems control and auditability features of the application are functional.)
+This step was skipped for expediency
 
 5.5 Performance Testing
 
-TBD (Testing done to ensure that that the application performs to customer expectations (response time, availability, portability, and scalability)).
+This step was skipped for expediency
 
 5.6 Regression Testing
 
-TBD (Testing done to ensure that that applied changes to the application have not adversely affected previously tested functionality.)
+If we fail to make 'em work:
+We recognize that there are a number of test cases provided by the developers, but we have been unable to run them.
+
+Otherwise:
+TBD (Can we get these to work? They're there, but I can't run them for some reason. Write here about their results.)
 
 5.7 Acceptance Testing
 
-TBD (Testing conducted to determine whether or not a system satisfies the acceptance criteria and to enable the customer to determine whether or not to accept the system. Acceptance testing ensures that customer requirements' objectives are met and that all components are correctly included in a customer package.)
+This step was skipped for expediency
 
 5.8 Beta Testing
 
-TBD (Testing, done by the customer, using a pre-release version of the product to verify and validate that the system meets business functional requirements. The purpose of beta testing is to detect application faults, failures, and defects.)
+FreeCol is arguably in a beta/post-release testing phase, since the game is available to download from their website. The results of public complaints are included in their issue tracker, on their official github page. We have not intentionally managed to solve any of the open issues.
 		
 ----------------------------------
 
