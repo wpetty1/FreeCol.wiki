@@ -70,11 +70,12 @@ Afferent Coupling: The number of classes in other packages that depend upon clas
 
 2. TEST ITEMS
 
-TBD
+Please visit our commit log for details.
+https://github.com/wpetty1/FreeCol/commits/master
 
 2.1 Program Modules 
 
-TBD (Outline testing to be performed by the developer for each module being built.) 
+This step was skipped for expediency; Suffice to say, some of our tests may overlap with the original tests provided by the previous team, and we didn't want to spend our limited time sorting through them.
 		
 2.2 User Procedures 
 
@@ -113,7 +114,8 @@ To begin, we ran SpotBugs and CheckStyle on the packages and proceeded to correc
 
 5.1 Component Testing 
 
-TBD (Testing conducted to verify the implementation of the design for one software element (e.g., unit, module) or a collection of software elements. Sometimes called unit testing. The purpose of component testing is to ensure that the program logic is complete and correct and ensuring that the component works as designed.)
+Please visit our commit log for details.
+https://github.com/wpetty1/FreeCol/commits/master
  
 5.2 Integration Testing 
 
@@ -160,19 +162,21 @@ FreeCol is arguably in a beta/post-release testing phase, since the game is avai
 
 6.  PASS / FAIL CRITERIA
 
-TBD (Specify the criteria to be used to determine whether each item has passed or failed testing.)
+Please visit our commit log for details.
+https://github.com/wpetty1/FreeCol/commits/master
 
 6.1 Suspension Criteria
 
-TBD (Specify the criteria used to suspend all or a portion of the testing activity on test items associated with the plan.)
+N/A
 
 6.2 Resumption Criteria
 
-TBD (Specify the conditions that need to be met to resume testing activities after suspension. Specify the test items that must be repeated when testing is resumed.)
+N/A
 
 6.3 Approval Criteria
 
-TBD (Specify the conditions that need to be met to approve test results. Define the formal testing approval process.)
+If all of the tests pass when ran, the common package should (hopefully) be fine.
+If any of the tests fail, then there are issues that need to be addressed.
 
 ----------------------------------
 
@@ -182,7 +186,8 @@ TBD (Identify the methods and criteria used in performing test activities. Defin
 
 7.1 Test Deliverables
 
-TBD (Identify the deliverable documents from the test process. Test input and output data should be identified as deliverables. Testing report logs, test incident reports, test summary reports, and metrics' reports must be considered testing deliverables.)
+All old tests pass on the original program.
+Due to refactoring, some tests failed on the updated version.
 
 7.2 Testing Tasks
 
