@@ -224,19 +224,19 @@ This step was skipped for expediency; As an open source project, testing securit
 
 TBD (Incomplete List)
 
-Eclipse IDE
-CodePro - Its analysis function was originally used to create our first scope. This approach was scrapped. The plugin was later used to generate some test cases for our chosen scope.
-CheckStyle - Results Deemed Useless
-SpotBugs - We corrected the bugs found with this within our chosen scope.
-JUnit - Utilized for unit testing.
-Sonarlint - Used to refactor numerous files.
-JDepend - Used to find the packages with highest Afferent Coupling
-ECLEmma - Used to confirm test code coverage.
+* Eclipse IDE
+* CodePro - Its analysis function was originally used to create our first scope. This approach was scrapped. The plugin was later used to generate some test cases for our chosen scope.
+* CheckStyle - Results Deemed Useless
+* SpotBugs - We corrected the bugs found with this within our chosen scope.
+* JUnit - Utilized for unit testing.
+* Sonarlint - Used to refactor numerous files.
+* JDepend - Used to find the packages with highest Afferent Coupling
+* ECLEmma - Used to confirm test code coverage.
 
 Alternative suggestions that were not fully integrated due to time constraints: 
-Eclipse Memory Analyzer - Doesn't work, due to the build step required to run a program.
-PMD - Doesn't work, seems too complicated and/or useless.
-Google WindowTester Pro - Would be useful for confirming our feature.
+* Eclipse Memory Analyzer - Doesn't work, due to the build step required to run a program.
+* PMD - Doesn't work, seems too complicated and/or useless.
+* Google WindowTester Pro - Would be useful for confirming our feature.
 
 8.5 Risks and Assumptions
 
