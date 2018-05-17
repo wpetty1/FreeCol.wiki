@@ -225,8 +225,6 @@ This step was skipped for expediency; As an open source project, testing securit
 
 8.4 Tools
 
-TBD
-
 * Eclipse IDE
 * CodePro - Its analysis function was originally used to create our first scope. This approach was scrapped. The plugin was later used to generate some test cases for our chosen scope.
 * CheckStyle - Results Deemed Useless
