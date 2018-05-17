@@ -236,7 +236,7 @@ This step was skipped for expediency; As an open source project, testing securit
 * JDepend - Used to find the packages with highest Afferent Coupling
 * ECLEmma - Used to confirm test code coverage.
 
-Alternative suggestions that were not fully integrated due to time constraints: 
+Alternative suggestions that were not fully integrated due to complications and time constraints: 
 * Eclipse Memory Analyzer - Doesn't work, due to the build step required to run a program.
 * PMD - Doesn't work, seems too complicated and/or useless.
 * Google WindowTester Pro - Would be useful for confirming our feature.
