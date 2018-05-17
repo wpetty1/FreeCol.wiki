@@ -98,7 +98,7 @@ We will be testing the classes with Afferent Coupling greater than 15 (an arbitr
 
 We will be avoiding any methods with complexity over 30 for the time being due to time constraints. We will also not be testing the AI packages due to their deep and subtle impact on the game, and we will not be testing the server packages in order to focus on a single-player experience.
 
-We also will not be testing any classes outside of the common package, as a result of our chosen scope.
+We also will generally not be testing any classes outside of the common package, unless it is related to our new feature, as a result of our chosen scope.
 		
 ----------------------------------
 
