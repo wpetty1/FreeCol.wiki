@@ -192,7 +192,10 @@ Our tests are runnable from their own separate project, but are numerous and inc
 
 7.3 Responsibilities
 
-TBD (Identify the groups responsible for managing, designing, preparing, executing, witnessing, checking, and resolving test activities. These groups may include the developers, testers, operations staff, technical support staff, data administration staff, and the user staff.)
+Collin: Using JDepend to find a second approach, Fixing the non-empty generated CodePro tests, SonarLint refactoring.
+Cole: Figuring out how to run the original test files, integrating Collin's changes, adding a new feature.
+William: Using SpotBugs, PMD, CheckStyle to improve the current program.
+Dalton: Using CodePro to narrow the scope (scrapped approach), utilizing the data gathered by Collin's JDepend use to reach the chosen scope, maintaining the Software, keeping the group's goals in sight, and general Java/GitHub assistance.
 
 7.4 Resources
 
@@ -222,7 +225,7 @@ This step was skipped for expediency; As an open source project, testing securit
 
 8.4 Tools
 
-TBD (Incomplete List)
+TBD
 
 * Eclipse IDE
 * CodePro - Its analysis function was originally used to create our first scope. This approach was scrapped. The plugin was later used to generate some test cases for our chosen scope.
