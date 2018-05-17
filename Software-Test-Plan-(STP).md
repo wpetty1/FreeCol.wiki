@@ -73,7 +73,7 @@ https://github.com/wpetty1/FreeCol/commits/master
 
 2.1 Program Modules 
 
-This step was skipped for expediency; Suffice to say, some of our tests may overlap with the original tests provided by the previous team, and we didn't want to spend our limited time sorting through them.
+This step was skipped for expediency; Our tests are used in the same way the original tests were.
 		
 2.2 User Procedures 
 
