@@ -206,7 +206,7 @@ This step was skipped for expediency
 
 8. ENVIRONMENTAL REQUIREMENTS
 
-TBD 	(Specify both the necessary and desired properties of the test environment including the physical characteristics, communications, mode of usage, and testing supplies. Also provide the levels of security required to perform test activities. Identify special test tools needed and other testing needs (space, machine time, and stationary supplies. Identify the source of all needs that is not currently available to the test group.) 
+This step was skipped for expediency; All requirements are met in some capacity by Towson University.
 
 8.1 Hardware
 
@@ -222,7 +222,7 @@ This step was skipped for expediency; As an open source project, testing securit
 
 8.4 Tools
 
-TBD
+TBD (Incomplete List)
 
 Eclipse IDE
 CodePro - Its analysis function was originally used to create our first scope. This approach was scrapped. The plugin was later used to generate some test cases for our chosen scope.
