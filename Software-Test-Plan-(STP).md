@@ -195,7 +195,7 @@ CodePro's tests are runnable from their own separate project, but are numerous, 
 7.3 Responsibilities
 
 Collin: Using JDepend to find a second approach, Fixing the non-empty generated CodePro tests, SonarLint refactoring.
-Cole: Figuring out how to run the original test files, integrating Collin's changes, adding a new feature.
+Cole: Figuring out how to run the original test files, integrating Collin's changes, adding a new feature, maintaining software and github, keeping groups goals in sight and reminding them what is needed.
 William: Using SpotBugs, PMD, CheckStyle to improve the current program.
 Dalton: Using CodePro to narrow the scope (scrapped approach), utilizing the data gathered by Collin's JDepend use to reach the chosen scope, maintaining the Software, keeping the group's goals in sight, and general Java/GitHub assistance.
 
