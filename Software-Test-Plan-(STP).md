@@ -51,7 +51,7 @@ Overall, we aim to generally improve the quality of FreeCol by focusing on the c
 
 1.2 Testing Strategy 
 
-Please see Section 2 for specific testing information. 
+Please visit our commit log for details. https://github.com/wpetty1/FreeCol/commits/master
 
 1.3 Scope 
 
