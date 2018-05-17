@@ -11,7 +11,7 @@ FreeCol
 
 Software Quality Assurance Plan
 
-Version: (3)	Date: (05/15/2018)
+Version: (4)	Date: (05/16/2018)
  
 
 Document History and Distribution
@@ -24,7 +24,7 @@ Document History and Distribution
 * 1		4/16/18         Ran analysis (CodePro)  Collin
 * 2		4/30/18         Ran analysis (Jdepend)  Dalton
 * 3		5/15/18		Some Documentation	Dalton			
-			
+* 4		5/16/18		Wrapping Up Loose Ends	Dalton			
 			
 			
 			
