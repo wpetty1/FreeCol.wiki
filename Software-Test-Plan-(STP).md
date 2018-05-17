@@ -235,6 +235,7 @@ This step was skipped for expediency; As an open source project, testing securit
 * Sonarlint - Used to refactor numerous files.
 * JDepend - Used to find the packages with highest Afferent Coupling
 * ECLEmma - Used to confirm test code coverage.
+* ACTS - Used to form combinatorial test groups based on general hardware and software requirements likely expected of FreeCol.
 
 Alternative suggestions that were not fully integrated due to complications and time constraints: 
 * Eclipse Memory Analyzer - Doesn't work, due to the build step required to run a program.
